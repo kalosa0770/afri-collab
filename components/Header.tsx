@@ -117,7 +117,7 @@ export function Header() {
           })}
         </nav>
 
-        <Link href="/contact" className={`group hidden min-h-11 shrink-0 items-center gap-2 rounded-full bg-brand-900 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-accent-600 motion-reduce:transition-none lg:inline-flex ${FOCUS}`}>
+        <Link href="/contact" className={`group hidden min-h-11 shrink-0 items-center gap-2 rounded-full bg-brand-900 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-brand-800 motion-reduce:transition-none lg:inline-flex ${FOCUS}`}>
           Partner with us
           <ArrowRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-1 motion-reduce:transition-none" />
         </Link>

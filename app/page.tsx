@@ -152,7 +152,7 @@ export default function Home() {
                   <p className="mt-5 max-w-lg leading-7 text-white/80">
                     Based in Lusaka, Afri-Collaborations for Development is a not-for-profit organization working to build partnerships for sustainable, inclusive development across Africa.
                   </p>
-                  <Link href="/vision-mission" className="mt-8 inline-flex w-fit items-center gap-2 rounded text-sm font-bold text-white underline decoration-[#7EB2DA] decoration-2 underline-offset-8 hover:text-accent-500 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+                  <Link href="/vision-mission" className="mt-8 inline-flex w-fit items-center gap-2 rounded text-sm font-bold text-white underline decoration-[#7EB2DA] decoration-2 underline-offset-8 hover:text-white/80 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
                     Discover our vision <ArrowRight aria-hidden="true" className="h-4 w-4" />
                   </Link>
                 </div>

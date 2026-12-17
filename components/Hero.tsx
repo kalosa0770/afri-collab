@@ -35,11 +35,11 @@ export function Hero() {
             empower communities, and advance sustainable development across Africa.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
-            <Link href="/contact" className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-white px-7 py-3 text-sm font-bold text-brand-950 transition-colors hover:bg-accent-600 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
-              Partner with us <ArrowRight aria-hidden="true" className="h-4 w-4" />
+            <Link href="/contact" className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-white px-7 py-3 text-sm font-bold text-brand-950 transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none lg:inline-flex">
+              Partner with us <ArrowRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-1 motion-reduce:transition-none" />
             </Link>
-            <a href="#our-work" className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-white/40 px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
-              Explore our work <ArrowDown aria-hidden="true" className="h-4 w-4" />
+            <a href="#our-work" className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-white/40 px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none lg:inline-flex">
+              Explore our work <ArrowDown aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-1 motion-reduce:transition-none" />
             </a>
           </div>
           <p className="mt-10 text-sm text-white/60">Based in Lusaka, Zambia <span aria-hidden="true" className="mx-2 text-accent-500">•</span> A regional outlook</p>

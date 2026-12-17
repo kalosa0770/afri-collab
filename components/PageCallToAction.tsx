@@ -12,7 +12,7 @@ export function PageCallToAction() {
             <h2 className="font-display mt-4 text-2xl font-extrabold tracking-tight sm:text-3xl">Have an idea for collaboration?</h2>
             <p className="mt-3 leading-7 text-white/80">Whether you are a young leader or an organization, we would love to hear from you.</p>
           </div>
-          <Link href="/contact" className="inline-flex min-h-12 w-fit shrink-0 items-center gap-3 rounded-full bg-white px-7 py-3 text-sm font-bold text-brand-950 transition-colors hover:bg-accent-600 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+          <Link href="/contact" className="inline-flex min-h-12 w-fit shrink-0 items-center gap-3 rounded-full bg-white px-7 py-3 text-sm font-bold text-brand-950 transition-colors hover:bg-white/80 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
             Get in touch <ArrowRight aria-hidden="true" className="h-4 w-4" />
           </Link>
         </div>
