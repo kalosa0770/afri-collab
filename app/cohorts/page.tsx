@@ -51,14 +51,14 @@ export default function CohortsPage() {
           <Image src={riversideSunset} alt="" fill priority sizes="100vw" className="-z-20 object-cover object-[center_48%]" />
           <div aria-hidden="true" className="absolute inset-0 -z-10 bg-brand-950/75" />
           <div className="mx-auto max-w-7xl px-6 py-16 sm:px-10 md:py-20 lg:px-12">
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent-500">Our community</p>
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#7EB2DA]">Our community</p>
             <h1 className="font-display mt-5 max-w-3xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
               Cohorts, shared moments.
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-7 text-white/80 sm:text-lg sm:leading-8">
               A glimpse of the people, conversations, and connections that have brought our community together.
             </p>
-            <a href="#cohort-gallery" className="mt-8 inline-flex w-fit items-center gap-2 rounded text-sm font-bold text-white underline decoration-accent-500 decoration-2 underline-offset-8 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+            <a href="#cohort-gallery" className="mt-8 inline-flex w-fit items-center gap-2 rounded text-sm font-bold text-white underline decoration-[#7EB2DA] decoration-2 underline-offset-8 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
               Explore the gallery <ArrowDown aria-hidden="true" className="h-4 w-4" />
             </a>
           </div>
