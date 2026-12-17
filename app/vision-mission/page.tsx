@@ -28,14 +28,14 @@ export default function VisionMissionPage() {
           <Image src={STOCK_IMAGES.vision} alt="" fill priority sizes="100vw" className="-z-20 object-cover" />
           <div aria-hidden="true" className="absolute inset-0 -z-10 bg-brand-950/85" />
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-10 md:py-28 lg:px-12">
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent-500">Our purpose</p>
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#7EB2DA]">Our purpose</p>
             <h1 className="font-display mt-5 max-w-3xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
               A shared vision for a more inclusive Africa.
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-7 text-white/80 sm:text-lg sm:leading-8">
               Our vision, mission, and values guide how we connect people and work towards sustainable development.
             </p>
-            <a href="#vision" className="mt-8 inline-flex items-center gap-2 rounded text-sm font-bold text-white underline decoration-accent-500 decoration-2 underline-offset-8 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Explore our purpose</a>
+            <a href="#vision" className="mt-8 inline-flex items-center gap-2 rounded text-sm font-bold text-white underline decoration-[#7EB2DA] decoration-2 underline-offset-8 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Explore our purpose</a>
           </div>
         </section>
 
@@ -50,9 +50,9 @@ export default function VisionMissionPage() {
             </FadeIn>
             <FadeIn delay={0.1} className="h-full">
               <article className="h-full rounded-3xl bg-brand-950 p-8 text-white sm:p-10">
-                <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent-500">How we get there</p>
-                <h2 className="font-display mt-5 text-xl font-bold text-brand-300">Our mission</h2>
-                <p className="font-display mt-4 text-2xl font-bold leading-snug sm:text-3xl">To build and strengthen partnerships that enhance the capacity, effectiveness, and impact of development actors across Africa.</p>
+                <p className="text-xs font-bold uppercase tracking-[0.2em] text-white">How we get there</p>
+                <h2 className="font-display mt-5 text-xl font-bold text-white">Our mission</h2>
+                <p className="font-display mt-4 text-2xl font-bold text-white/80 leading-snug sm:text-3xl">To build and strengthen partnerships that enhance the capacity, effectiveness, and impact of development actors across Africa.</p>
               </article>
             </FadeIn>
           </div>

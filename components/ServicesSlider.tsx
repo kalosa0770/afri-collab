@@ -152,7 +152,7 @@ export function ServicesSlider() {
             aria-label={`${i + 1} of ${SERVICES.length}`}
             className="flex min-h-[14rem] shrink-0 basis-[85%] snap-start flex-col justify-between rounded-2xl bg-brand-900 p-7 text-white sm:basis-[calc((100%-1rem)/2)] lg:basis-[calc((100%-2rem)/3)]"
           >
-            <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-accent-500">
+            <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-white">
               <Icon aria-hidden className="h-6 w-6" />
             </span>
             <p className="font-display mt-10 text-xl font-bold leading-snug">

@@ -188,7 +188,7 @@ export default function KeyFocusAreasPage() {
           <FadeIn>
             <div className="grid gap-10 rounded-3xl bg-brand-950 p-8 sm:p-12 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
               <div>
-                <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-accent-500">What we work towards</p>
+                <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-[#7EB2DA]">What we work towards</p>
                 <h2 className="font-display text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
                   Organizational Objectives
                 </h2>
@@ -202,7 +202,7 @@ export default function KeyFocusAreasPage() {
               <ul className="space-y-5">
                 {OBJECTIVES.map((o) => (
                   <li key={o} className="flex items-start gap-3">
-                    <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent-500 text-brand-950">
+                    <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white text-brand-950">
                       <Check aria-hidden className="h-3.5 w-3.5" strokeWidth={3} />
                     </span>
                     <span className="text-base leading-relaxed text-white/90">

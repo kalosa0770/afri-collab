@@ -61,7 +61,7 @@ export function Contact({ standalone = false }: { standalone?: boolean }) {
 
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-6 sm:px-10 lg:grid-cols-[1fr_1.1fr] lg:items-start lg:gap-20 lg:px-12">
         <FadeIn>
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent-500">Start a conversation</p>
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#7EB2DA]">Start a conversation</p>
           {standalone ? (
             <h1 className="font-display mt-5 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">Let&apos;s collaborate.</h1>
           ) : (
@@ -73,7 +73,7 @@ export function Contact({ standalone = false }: { standalone?: boolean }) {
             or a development agency or donor, we would love to hear from you.
           </p>
           <p className="mt-8 flex items-center gap-3 text-[15px] font-semibold text-white">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 text-accent-500">
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 text-[#7EB2DA]">
               <MapPin aria-hidden className="h-5 w-5" />
             </span>
             Headquartered in Lusaka, Zambia
@@ -213,7 +213,7 @@ export function Contact({ standalone = false }: { standalone?: boolean }) {
               <button
                 type="submit"
                 disabled={status === "submitting"}
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-accent-500 px-6 py-3.5 text-sm font-semibold text-brand-950 transition-colors hover:bg-accent-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:cursor-not-allowed disabled:opacity-60"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand-950 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-accent-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {status === "submitting" ? "Sending..." : "Send message"}
                 <Send aria-hidden className="h-4 w-4" />

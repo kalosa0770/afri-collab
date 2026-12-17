@@ -145,14 +145,14 @@ export default function Home() {
                   <Image src={STOCK_IMAGES.homeAbout} alt="" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
                 </div>
                 <div id="vision-mission" className="flex flex-col justify-center p-8 text-white sm:p-12 lg:p-14">
-                  <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent-500">Our shared purpose</p>
+                  <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#7EB2DA]">Our shared purpose</p>
                   <h2 id="purpose-heading" className="font-display mt-5 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
                     Local roots. A shared vision for Africa.
                   </h2>
                   <p className="mt-5 max-w-lg leading-7 text-white/80">
                     Based in Lusaka, Afri-Collaborations for Development is a not-for-profit organization working to build partnerships for sustainable, inclusive development across Africa.
                   </p>
-                  <Link href="/vision-mission" className="mt-8 inline-flex w-fit items-center gap-2 rounded text-sm font-bold text-white underline decoration-accent-500 decoration-2 underline-offset-8 hover:text-accent-500 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+                  <Link href="/vision-mission" className="mt-8 inline-flex w-fit items-center gap-2 rounded text-sm font-bold text-white underline decoration-[#7EB2DA] decoration-2 underline-offset-8 hover:text-accent-500 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
                     Discover our vision <ArrowRight aria-hidden="true" className="h-4 w-4" />
                   </Link>
                 </div>

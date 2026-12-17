@@ -18,14 +18,14 @@ export function KeyFocusHero({ slides }: { slides: Slide[] }) {
     <section className="bg-brand-950 text-white">
       <div className="mx-auto grid max-w-7xl lg:min-h-[520px] lg:grid-cols-2">
         <div className="flex flex-col justify-center px-6 py-16 sm:px-10 lg:px-12 lg:py-20">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-accent-500">Our focus areas</p>
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#7EB2DA]">Our focus areas</p>
           <h1 className="font-display mt-5 max-w-xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
             Working together for inclusive development.
           </h1>
           <p className="mt-6 max-w-xl text-base leading-7 text-white/80 sm:text-lg sm:leading-8">
             From youth leadership to stronger institutions, our focus areas connect people and ideas around shared challenges.
           </p>
-          <a href="#focus-areas" className="mt-8 inline-flex w-fit items-center gap-2 rounded text-sm font-bold text-white underline decoration-accent-500 decoration-2 underline-offset-8 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+          <a href="#focus-areas" className="mt-8 inline-flex w-fit items-center gap-2 rounded text-sm font-bold text-white underline decoration-[#7EB2DA] decoration-2 underline-offset-8 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
             Explore all focus areas <ArrowRight aria-hidden="true" className="h-4 w-4" />
           </a>
         </div>
